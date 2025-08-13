@@ -37,7 +37,7 @@ router.post("/authLogin", async (req, res) => {
             return res.status(400).json({ msg: "Invalid credentials" });
         }
 
-        res.json({ msg: "Login successful" });
+        res.json(user);
     } catch (error) {
         res.status(500).json({ msg: "Server error", error });
     }
